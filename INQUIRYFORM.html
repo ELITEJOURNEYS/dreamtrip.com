@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamTrip - Inquiry Form</title>
+    <style>
+        /* This is where the styling code would go */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: #333;
+            overflow: hidden;
+            text-align: center;
+        }
+        .nav-bar a {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+        .nav-bar a:hover {
+            background-color: #575757;
+        }
+        .form-container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .form-section {
+            margin-bottom: 20px;
+        }
+        .form-section h3 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="tel"],
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            resize: vertical;
+        }
+        .radio-group label {
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .checkbox-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .form-container button {
+            width: 100%;
+            padding: 15px;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1em;
+            cursor: pointer;
+        }
+        .form-container button:hover {
+            background-color: #575757;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav-bar">
+        <a href="index.html">HOME</a>
+        <a href="inquiry-form.html">INQUIRY FORM</a>
+        <a href="#">PROMOTIONAL HAJJ AND UMRAH PACKAGES</a>
+        <a href="#">FLIGHTS</a>
+        <a href="#">GROUND TRANSPORT</a>
+        <a href="#">VISA</a>
+    </div>
+
+    <div class="form-container">
+        <h2>Your Journey Starts Here</h2>
+        <p>Please fill out the form below and a DreamTrip specialist will get back to you with a personalized quote.</p>
+
+        <form action="#" method="POST">
+
+            <div class="form-section">
+                <h3>Contact Details</h3>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>Trip Details</h3>
+                <div class="form-group">
+                    <label for="trip_type">Type of Trip</label>
+                    <select id="trip_type" name="trip_type" required>
+                        <option value="">-- Select One --</option>
+                        <option value="Umrah">Umrah</option>
+                        <option value="Hajj">Hajj</option>
+                        <option value="Holiday">Holiday</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Number of Travelers</label>
+                    <input type="number" name="adults" placeholder="Adults" min="1" required>
+                    <input type="number" name="children" placeholder="Children" min="0">
+                    <input type="number" name="infants" placeholder="Infants" min="0">
+                </div>
+                <div class="form-group">
+                    <label for="travel_dates">Travel Dates</label>
+                    <input type="text" id="travel_dates" name="travel_dates" placeholder="e.g., Dec 10-20, 2025">
+                    <label><input type="checkbox" name="flexible_dates"> Dates are flexible</label>
+                </div>
+                <div class="form-group">
+                    <label for="passport_ready">Is your passport ready?</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="passport_ready" value="yes" required> Yes</label>
+                        <label><input type="radio" name="passport_ready" value="no"> No</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>Accommodation Preferences</h3>
+                <div class="form-group">
+                    <label for="hotel_rating">Hotel Rating</label>
+                    <select id="hotel_rating" name="hotel_rating">
+                        <option value="">-- Select One --</option>
+                        <option value="5-star">5-Star</option>
+                        <option value="4-star">4-Star</option>
+                        <option value="3-star">3-Star</option>
+                        <option value="cheaper">Cheaper</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="meal_plan">Meal Plan</label>
+                    <select id="meal_plan" name="meal_plan">
+                        <option value="">-- Select One --</option>
+                        <option value="breakfast">With Breakfast</option>
+                        <option value="no-meals">No Meals</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="haram_proximity">Proximity to Haram (for Umrah/Hajj)</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="haram_proximity" value="very-close"> Very Close</label>
+                        <label><input type="radio" name="haram_proximity" value="short-walk"> A Short Walk</label>
+                        <label><input type="radio" name="haram_proximity" value="not-important"> Not Important</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>Additional Information</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="include_transport"> Include Ground Transport</label>
+                    <label><input type="checkbox" name="include_visa"> Include Visa Assistance</label>
+                </div>
+                <div class="form-group">
+                    <label for="special_requests">Any Other Special Requests?</label>
+                    <textarea id="special_requests" name="special_requests" rows="4"></textarea>
+                </div>
+            </div>
+
+            <button type="submit">Submit Inquiry</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
